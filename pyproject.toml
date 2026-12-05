@@ -1,0 +1,40 @@
+[build-system]
+requires = ["uv_build==0.11.29"]
+build-backend = "uv_build"
+
+[project]
+name = "aegisrag"
+version = "0.1.0.dev0"
+description = "Adaptive, evidence-grounded retrieval-augmented generation"
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1"]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.27,<1", "pytest>=8,<10", "ruff>=0.11,<1"]
+
+[project.optional-dependencies]
+retrieval = ["rank-bm25", "qdrant-client", "langchain-core"]
+local-models = ["sentence-transformers", "torch"]
+jev = ["typesafe-sdk==0.7.5"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "(sys_platform == 'win32' or sys_platform == 'linux') and (platform_machine == 'AMD64' or platform_machine == 'x86_64')" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["loopback_socketpair: permit local asyncio socketpair for API client tests"]
+
+[tool.ruff]
+target-version = "py311"

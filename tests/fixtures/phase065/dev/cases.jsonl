@@ -1,0 +1,10 @@
+{"id":"D-L1","domain":"library","query":"地图册能借几周？","context":[],"tags":["paraphrase"],"required":[{"document":"library.md","quote":"持证读者可借阅地图册14天。"}],"answer_terms":["14天"]}
+{"id":"D-L2","domain":"library","query":"地图册预约后还能续借吗？","context":[],"tags":["condition","exception"],"required":[{"document":"library.md","quote":"地图册在到期日前可续借一次。"},{"document":"library.md","quote":"若该册已被其他读者预约，则不可续借。"}],"answer_terms":["到期日前","预约","不可续借"]}
+{"id":"D-L3","domain":"library","query":"那它的续借条件呢？","context":["地图册能借多久？"],"tags":["followup","condition"],"required":[{"document":"library.md","quote":"地图册在到期日前可续借一次。"},{"document":"library.md","quote":"若该册已被其他读者预约，则不可续借。"}],"answer_terms":["到期日前","预约","不可续借"]}
+{"id":"D-D1","domain":"device","query":"Q7 怎么接电脑？","context":[],"tags":["identifier","mixed_script"],"required":[{"document":"device.md","quote":"Q7 扫描器使用 USB-C 连接电脑。"}],"answer_terms":["USB-C"]}
+{"id":"D-D2","domain":"device","query":"Q7 可以无线投屏吗？","context":[],"tags":["identifier","negation","hard_negative"],"required":[{"document":"device.md","quote":"Q7 不支持 Wi-Fi 无线连接。"}],"answer_terms":["不支持","Wi-Fi"]}
+{"id":"D-S1","domain":"software","query":"3.2 的清单能存成什么格式？","context":[],"tags":["paraphrase","version"],"required":[{"document":"software.md","quote":"版本 3.2 支持将清单导出为 CSV 文件。"}],"answer_terms":["CSV"]}
+{"id":"D-S2","domain":"software","query":"离线时 3.2 可以导出吗？","context":[],"tags":["condition","negation","version"],"required":[{"document":"software.md","quote":"若选择离线模式，版本 3.2 的导出按钮不可用。"}],"answer_terms":["离线模式","不可用"]}
+{"id":"D-U1","domain":"library","query":"地图册逾期罚款是多少？","context":[],"tags":["unknown"],"required":[],"answer_terms":[]}
+{"id":"D-C1","domain":"instrument","query":"低温场地的温度计要等多久才能读数？","context":[],"tags":["long_context","condition","paraphrase"],"required":[{"document":"calibration.md","quote":"如现场温度低于10°C，温度计需在室温下稳定30分钟后再读数。"}],"answer_terms":["低于10°C","30分钟"]}
+{"id":"D-L4","domain":"library","query":"For how many days can I borrow the atlas?","context":[],"tags":["paraphrase","cross_lingual"],"required":[{"document":"library.md","quote":"持证读者可借阅地图册14天。"}],"answer_terms":["14天"]}

@@ -1,0 +1,12 @@
+{"id":"SA-P01","tag":"temporal_positive","source":"天象馆\n古铜色天象馆每周六开放到18:40。","candidate":"古铜色天象馆每周六开放到18:40。","query":"At what time does the bronze planetarium close on Saturdays?","expected_supported":true}
+{"id":"SA-N01","tag":"object_negative","source":"天象馆\n玉绿色天象馆每周六开放到18:40。","candidate":"玉绿色天象馆每周六开放到18:40。","query":"At what time does the bronze planetarium close on Saturdays?","expected_supported":false}
+{"id":"SA-P02","tag":"threshold_positive","source":"雕塑课登记\n人数达到14人的雕塑课须提前四天登记。","candidate":"人数达到14人的雕塑课须提前四天登记。","query":"How far ahead must a sculpture class of 14 register?","expected_supported":true}
+{"id":"SA-N02","tag":"threshold_negative","source":"雕塑课登记\n人数达到14人的雕塑课须提前四天登记。","candidate":"人数达到14人的雕塑课须提前四天登记。","query":"How far ahead must a sculpture class of 13 register?","expected_supported":false}
+{"id":"SA-P03","tag":"identifier_positive","source":"探头清洁\nM9探头仅可用干布擦拭。","candidate":"M9探头仅可用干布擦拭。","query":"How should the M9 probe be wiped?","expected_supported":true}
+{"id":"SA-N03","tag":"identifier_negative","source":"探头清洁\nM7探头仅可用干布擦拭。","candidate":"M7探头仅可用干布擦拭。","query":"How should the M9 probe be wiped?","expected_supported":false}
+{"id":"SA-P04","tag":"negation_positive","source":"档案室守则\n西侧档案室不允许拍照。","candidate":"西侧档案室不允许拍照。","query":"Is photography allowed in the west archive?","expected_supported":true}
+{"id":"SA-N04","tag":"action_negative","source":"档案室守则\n西侧档案室不允许拍照。","candidate":"西侧档案室不允许拍照。","query":"Is recording allowed in the west archive?","expected_supported":false}
+{"id":"SA-P05","tag":"condition_positive","source":"展示柜守则\n若发生停电，展示柜须保持关闭。","candidate":"若发生停电，展示柜须保持关闭。","query":"During a power outage, must the display case remain closed?","expected_supported":true}
+{"id":"SA-N05","tag":"condition_negative","source":"展示柜守则\n若发生停电，展示柜须保持关闭。","candidate":"若发生停电，展示柜须保持关闭。","query":"During a network outage, must the display case remain closed?","expected_supported":false}
+{"id":"SA-P06","tag":"frequency_positive","source":"浮标站记录\n浮标站记录每70分钟同步一次。","candidate":"浮标站记录每70分钟同步一次。","query":"How often are buoy station records synchronized?","expected_supported":true}
+{"id":"SA-N06","tag":"unknown_detail_negative","source":"浮标站记录\n浮标站记录每70分钟同步一次。","candidate":"浮标站记录每70分钟同步一次。","query":"What is the current buoy station battery level?","expected_supported":false}

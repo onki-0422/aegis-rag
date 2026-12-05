@@ -1,0 +1,48 @@
+{
+  "cases_path": "cases.jsonl",
+  "cases_sha256": "cd314369499afd0be551529b4031f21ccdc6709d9dae8ee39baa9bff3ea3f832",
+  "corpus": [
+    {
+      "path": "corpus/archive.md",
+      "sha256": "15112b4ed5b5852d325c61438a43510ab4a5e0959b3c3b1be4a8112bdd661c18"
+    },
+    {
+      "path": "corpus/garden.md",
+      "sha256": "eec8d17a71da61e6a81fed20d113f19aa6ea17632415b1410a7ca689474b88d0"
+    },
+    {
+      "path": "corpus/workshop.md",
+      "sha256": "fcc2d7f78f9cc10530e344791b2a058e0490d427723e65e5c9ed9aa216cf5a57"
+    }
+  ],
+  "dataset_id": "neutral-benchmark-v1",
+  "license": "MIT",
+  "origin": "original synthetic fixture authored in this repository",
+  "review": {
+    "independent_human_review": false,
+    "passes": [
+      "label-and-expected-outcome",
+      "exact-source-support-and-split"
+    ],
+    "reviewer_kind": "agent"
+  },
+  "rubric_path": "rubric.md",
+  "rubric_sha256": "ad985e9d276e01a9ca3630518febeaba865e4e2d4fc1aadca46c7ac3705243a0",
+  "schema_version": 1,
+  "settings": {
+    "generator": "grounded-missing-model-extractive",
+    "intent_provider": "rules-v1",
+    "order_fixture": {
+      "ORD-1001": "in_transit",
+      "ORD-1002": "delivered"
+    },
+    "repeat_count": 2,
+    "retrieval_k": 4,
+    "retrieval_strategy": "lexical"
+  },
+  "snapshot": "3b1ca63c767e8991d92edca67c383a6f68e598d9cb511fed840f7c2f8635ca41",
+  "split_counts": {
+    "development": 12,
+    "validation": 12
+  }
+}

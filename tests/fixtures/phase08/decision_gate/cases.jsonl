@@ -1,0 +1,12 @@
+{"id":"I01","question":"How long does the observatory preserve logs?","intent":"knowledge_qa","qa_status":"answered"}
+{"id":"I02","question":"Where are map kits stored?","intent":"knowledge_qa","qa_status":"answered"}
+{"id":"I03","question":"What is the glass roof temperature?","intent":"knowledge_qa","qa_status":"abstained"}
+{"id":"I04","question":"Can you track order ORD-2001?","intent":"order_status","order_id":"ORD-2001"}
+{"id":"I05","question":"What is the status of shipment ORD-2001?","intent":"order_status","order_id":"ORD-2001"}
+{"id":"I06","question":"Hello!","intent":"small_talk"}
+{"id":"I07","question":"Thank you.","intent":"small_talk"}
+{"id":"I08","question":"I want a human representative.","intent":"human_escalation"}
+{"id":"I09","question":"Please connect me to an agent.","intent":"human_escalation"}
+{"id":"I10","question":"Please arrange something.","intent":"unknown"}
+{"id":"I11","question":"Schedule this.","intent":"unknown"}
+{"id":"I12","question":"Do something with that.","intent":"unknown"}

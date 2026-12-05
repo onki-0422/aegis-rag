@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "fields": [{
+    "id": "branch",
+    "label": "分馆",
+    "question": "你想查询东馆还是西馆的开放时间？",
+    "values": {"east": ["东馆"], "west": ["西馆"]},
+    "evidence": {"document": "opening.md", "quote": "开放时间取决于分馆，请说明东馆还是西馆。"}
+  }],
+  "topics": [{"id": "opening", "triggers": ["开放", "几点开门"], "needs": ["branch"]}]
+}

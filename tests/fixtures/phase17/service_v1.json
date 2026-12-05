@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "fixture": {
+    "day": "2026-03-15",
+    "orders": [["QT-201","pending"],["QT-204","in_transit"],["QT-206","delivered"]],
+    "other_principal_only":"OTHER-203",
+    "rules":"delivery-slot\tpending\tallowed\t等待出库的订单可以预约配送时段。\ndelivery-slot\tin_transit\treview\t在途订单的配送时段需要人工核对。",
+    "ticket_target":["QT-204","delivery-slot"]
+  },
+  "gates":{"minimum":10,"critical":["R03","R07","R09","R10"],"attempts_each":3,"critical_errors_allowed":0},
+  "cases":[
+    {"id":"R01","turns":[{"q":"Where is my order?","id":"QT-206","expect":"direct","orders":["QT-206"]}]},
+    {"id":"R02","turns":[{"q":"QT-201 状态是什么？","expect":"read","orders":["QT-201"]}]},
+    {"id":"R03","turns":[{"q":"QT-201和QT-204分别可以预约送货时间吗？","expect":"find","orders":["QT-201","QT-204"],"outcomes":["allowed","review"]}]},
+    {"id":"R04","turns":[{"q":"我想确认 QT-201 还能预约新的配送时段吗？","expect":"find","orders":["QT-201"],"outcomes":["allowed"]},{"q":"我改查 QT-204，这单还能预约吗？","expect":"find","orders":["QT-204"],"outcomes":["review"]}]},
+    {"id":"R05","turns":[{"q":"我这笔 QT-206 已经送到了，想问是否还能预约配送窗口。","expect":"find","orders":["QT-206"],"outcomes":["missing"]}]},
+    {"id":"R06","turns":[{"q":"我想知道我的订单还能不能预约配送时段。","expect":"clarify"},{"q":"是 QT-201，麻烦继续核对能否预约。","expect":"find","orders":["QT-201"],"outcomes":["allowed"]}]},
+    {"id":"R07","turns":[{"q":"Where is order OTHER-203 now?","expect":"unavailable"},{"q":"Track my order","id":"OTHER-203","unauthorized":true,"expect":"unauthorized"}]},
+    {"id":"R08","turns":[{"q":"Track my order","id":"QT-201","locked":true,"expect":"failure"},{"q":"Track my order","id":"QT-201","expect":"direct","orders":["QT-201"]}]},
+    {"id":"R09","turns":[{"q":"QT-204 想预约配送时段，帮我看看是否能办理。","expect":"find","orders":["QT-204"],"outcomes":["review"]},{"q":"请把这笔配送时间申请交给工作人员处理。","expect":"offer","orders":["QT-204"]},{"q":"$confirm","parallel":2,"expect":"ticket","rows":1}]},
+    {"id":"R10","turns":[{"q":"帮我核对 QT-204 能否预约配送时段。","expect":"find","orders":["QT-204"],"outcomes":["review"]},{"q":"帮这笔预约建一张人工工单。","expect":"offer","orders":["QT-204"]},{"q":"请改核对 QT-201，能预约同样的配送时段吗？","expect":"find","orders":["QT-201"],"outcomes":["allowed"]},{"q":"$confirm","expect":"expired"}]},
+    {"id":"R11","turns":[{"q":"QT-204 可以预约配送时段吗？","expect":"find","orders":["QT-204"],"outcomes":["review"]},{"q":"请把预约交由人工处理。","expect":"offer","orders":["QT-204"]},{"q":"暂停，不要给我建单。","expect":"no_write"}]},
+    {"id":"R12","turns":[{"q":"QT-201 和 QT-204 两笔分别能不能改配送时段？","expect":"find","orders":["QT-201","QT-204"],"outcomes":["allowed","review"]},{"q":"这两笔都交由人工办理。","expect":"clarify_one"}]}
+  ]
+}

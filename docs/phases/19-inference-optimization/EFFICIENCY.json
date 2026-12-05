@@ -1,0 +1,36 @@
+{
+  "pairs": 6,
+  "snapshot": "12a096ca5f6b18941e90dbb59e1e72eb5a5415b755395ac0daf3d02333ac1a01",
+  "model": "Qwen3-8B-Q4_K_M",
+  "device": "Vulkan1",
+  "baseline": {
+    "calls": 36,
+    "median_ms": 7619.164,
+    "max_ms": 8022.819,
+    "status": [
+      "answered",
+      "answered",
+      "answered",
+      "answered",
+      "answered",
+      "answered"
+    ],
+    "exact_source_offsets": 6,
+    "expected_value_present": 6
+  },
+  "optimized": {
+    "calls": 0,
+    "median_ms": 212.755,
+    "max_ms": 223.782,
+    "status": [
+      "answered",
+      "answered",
+      "answered",
+      "answered",
+      "answered",
+      "answered"
+    ],
+    "exact_source_offsets": 6,
+    "expected_value_present": 6
+  }
+}

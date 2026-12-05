@@ -1,0 +1,27 @@
+name: Foundation checks
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.29"
+      - run: uv sync --locked --extra retrieval --python ${{ matrix.python }}
+      - run: uv run --offline --frozen --no-sync ruff check .
+      - run: uv run --offline --frozen --no-sync python -c "import aegisrag"
+      - run: uv build --offline --out-dir .uv-cache/ci-dist
+      - run: uv run --offline --frozen --no-sync pytest -q
+        env:
+          AEGISRAG_DIST_DIR: .uv-cache/ci-dist

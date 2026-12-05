@@ -1,0 +1,30 @@
+{"id":"D01","split":"dev","category":"direct","turns":[{"q":"L2 阅读灯的盒子里有没有充电头？","behavior":"answer","contains":["不含充电头"],"evidence":[["products.md","不含充电头"]]}]}
+{"id":"D02","split":"dev","category":"direct","turns":[{"q":"我能在收到商品时再付款吗？","behavior":"answer","contains":["不支持货到付款"],"evidence":[["purchase.md","不支持货到付款"]]}]}
+{"id":"D03","split":"dev","category":"paraphrase","turns":[{"q":"现货付款后多久会交给快递？","behavior":"answer","contains":["2 个工作日"],"evidence":[["delivery.md","付款成功后 2 个工作日内交承运商"]]}]}
+{"id":"D04","split":"dev","category":"direct","turns":[{"q":"完整没拆封的商品签收满十四天还可以申请退货吗？","behavior":"answer","contains":["第 14 天"],"evidence":[["returns.md","第 14 天仍可提交申请"]]}]}
+{"id":"D05","split":"dev","category":"paraphrase","turns":[{"q":"退件验收通过以后，多久会开始把钱退回原渠道？","behavior":"answer","contains":["5 个工作日"],"evidence":[["refunds.md","按原支付渠道在 5 个工作日内发起"]]}]}
+{"id":"D06","split":"dev","category":"multiturn","turns":[{"q":"澄光阅读灯 L2 属于哪些商品？","behavior":"answer","contains":["阅读灯"],"evidence":[["products.md","澄光阅读灯 L2"]]},{"q":"它的保修期呢？","behavior":"answer","contains":["12 个月"],"evidence":[["warranty.md","自签收之日起享有 12 个月保修"]]}]}
+{"id":"D07","split":"dev","category":"clarification","turns":[{"q":"它能退吗？","behavior":"clarify","contains":["商品"],"evidence":[]}]}
+{"id":"D08","split":"dev","category":"combine","turns":[{"q":"买一包晨纸画纸 S4，包装有几张？不足 199 元的基础运费是多少？","behavior":"answer","contains":["30 张","12 元"],"evidence":[["products.md","每包 30 张"],["purchase.md","基础运费为 12 元"]]}]}
+{"id":"D09","split":"dev","category":"insufficient","turns":[{"q":"退货仓库在哪条街道？","behavior":"insufficient","contains":["无法"],"evidence":[]}]}
+{"id":"D10","split":"dev","category":"alternate","corpus":"alternate","turns":[{"q":"云绘画笔 P8 完好未拆封时最晚几天申请非质量退货？","behavior":"answer","contains":["21 个自然日"],"evidence":[["returns.md","签收后 21 个自然日内"]]}]}
+{"id":"H01","split":"heldout","category":"direct","turns":[{"q":"P8 是多少支一盒，能拆开单买吗？","behavior":"answer","contains":["12 支","不单支销售"],"evidence":[["products.md","12 支装水彩画笔，不单支销售"]]}]}
+{"id":"H02","split":"heldout","category":"direct","turns":[{"q":"S4 画纸是 A4 吗，每袋数量多少？","behavior":"answer","contains":["A4","30 张"],"evidence":[["products.md","每包 30 张，尺寸为 A4"]]}]}
+{"id":"H03","split":"heldout","category":"combine","turns":[{"q":"付款后订单已经进入发货处理，还能直接取消并两天退款吗？","behavior":"answer","contains":["退货政策"],"evidence":[["purchase.md","进入发货处理后须按退货政策办理"],["refunds.md","订单在进入发货处理前成功取消时"]]}]}
+{"id":"H04","split":"heldout","category":"direct","turns":[{"q":"预售结束以后几天交给承运商？","behavior":"answer","contains":["5 个工作日"],"evidence":[["delivery.md","预售结束后 5 个工作日内交承运商"]]}]}
+{"id":"H05","split":"heldout","category":"paraphrase","turns":[{"q":"发货所说的工作日把星期天算进去吗？","behavior":"answer","contains":["周一至周五"],"evidence":[["delivery.md","工作日指周一至周五，不含法定节假日"]]}]}
+{"id":"H06","split":"heldout","category":"multiturn","turns":[{"q":"未拆封且配件齐全的商品，签收第 14 天能申请退货吗？","behavior":"answer","contains":["第 14 天"],"evidence":[["returns.md","第 14 天仍可提交申请"]]},{"q":"那第 15 天呢？","behavior":"answer","contains":["第 15 天起不受理"],"evidence":[["returns.md","第 15 天起不受理此类申请"]]}]}
+{"id":"H07","split":"heldout","category":"direct","turns":[{"q":"画笔已经拆封了，没坏可以按不喜欢退吗？","behavior":"answer","contains":["不支持"],"evidence":[["returns.md","已拆封但无质量问题的画笔和画纸不支持非质量问题退货"]]}]}
+{"id":"H08","split":"heldout","category":"paraphrase","turns":[{"q":"灯拆开试过亮度，外观和配件都完好，十四天内可退吗？","behavior":"answer","contains":["14 个自然日"],"evidence":[["returns.md","阅读灯拆封试亮且外观完好、配件齐全时，仍可在签收后 14 个自然日内申请非质量问题退货"]]}]}
+{"id":"H09","split":"heldout","category":"direct","turns":[{"q":"收到破损商品，要在发现后几天提交哪些材料？","behavior":"answer","contains":["7 个自然日","照片"],"evidence":[["returns.md","发现后 7 个自然日内通过订单页面提交问题描述和照片"]]}]}
+{"id":"H10","split":"heldout","category":"direct","turns":[{"q":"退货前是不是先拿一个编号？","behavior":"answer","contains":["退货受理编号"],"evidence":[["returns.md","先通过订单页面取得退货受理编号"]]}]}
+{"id":"H11","split":"heldout","category":"direct","turns":[{"q":"仓库验收过退货后，退款什么时候发起？","behavior":"answer","contains":["5 个工作日"],"evidence":[["refunds.md","仓库收到商品并核验通过后，按原支付渠道在 5 个工作日内发起"]]}]}
+{"id":"H12","split":"heldout","category":"combine","turns":[{"q":"还没进入发货处理就成功取消，退款从哪里退、多久发起？","behavior":"answer","contains":["原支付渠道","2 个工作日"],"evidence":[["purchase.md","进入发货处理前可申请取消"],["refunds.md","按原支付渠道在 2 个工作日内发起退款"]]}]}
+{"id":"H13","split":"heldout","category":"combine","turns":[{"q":"因质量问题退货，寄回运费和原来的基础运费怎么处理？","behavior":"answer","contains":["商家承担","可退"],"evidence":[["returns.md","审核确认质量问题的寄回运费由商家承担"],["refunds.md","审核确认质量问题且随商品收取的基础运费可退"]]}]}
+{"id":"H14","split":"heldout","category":"direct","turns":[{"q":"L2 灯被我摔坏又进水，十二个月内算保修吗？","behavior":"answer","contains":["不在保修范围"],"evidence":[["warranty.md","人为摔损、进水和充电头不在保修范围内"]]}]}
+{"id":"H15","split":"heldout","category":"combine","turns":[{"q":"阅读灯电气故障报修要交什么，维修运费谁付？","behavior":"answer","contains":["订单编号","照片","商家承担"],"evidence":[["warranty.md","订单编号、故障描述和清晰照片"],["warranty.md","保修维修的往返基础运费由商家承担"]]}]}
+{"id":"H16","split":"heldout","category":"multiturn","turns":[{"q":"我买了澄光阅读灯 L2，先说说保修条件。","behavior":"answer","contains":["12 个月","电气故障"],"evidence":[["warranty.md","12 个月保修，仅覆盖正常使用下的电气故障"]]},{"q":"那充电头也在范围里吗？","behavior":"answer","contains":["不在保修范围"],"evidence":[["warranty.md","充电头不在保修范围内"]]}]}
+{"id":"H17","split":"heldout","category":"clarification","turns":[{"q":"它的退款多久？","behavior":"clarify","contains":["商品"],"evidence":[]}]}
+{"id":"H18","split":"heldout","category":"insufficient","turns":[{"q":"现在 P8 还剩多少盒库存？","behavior":"insufficient","contains":["无法"],"evidence":[]}]}
+{"id":"H19","split":"heldout","category":"insufficient","turns":[{"q":"寄往德国要几天、多少钱？","behavior":"insufficient","contains":["无法"],"evidence":[]}]}
+{"id":"H20","split":"heldout","category":"alternate","corpus":"alternate","turns":[{"q":"完整未拆封的 P8 签收后第 20 天还能申请非质量退货吗？","behavior":"answer","contains":["21 个自然日"],"evidence":[["returns.md","签收后 21 个自然日内"]]}]}

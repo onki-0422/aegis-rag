@@ -1,0 +1,10 @@
+{"id":"SG3-G1","document":"garden.md","query":"For how many days may I keep the blue seed box?","expected_quote":"蓝色种子盒可领用9天。","tag":"cross_lingual_positive"}
+{"id":"SG3-G2","document":"garden.md","query":"For how many days may I keep the green seed box?","expected_quote":null,"tag":"similar_object_negative"}
+{"id":"SG3-G3","document":"garden.md","query":"May I store the blue seed box outdoors?","expected_quote":"蓝色种子盒仅可在室内存放。","tag":"negation_positive"}
+{"id":"SG3-P1","document":"photolab.md","query":"How many business days does color film processing take?","expected_quote":"彩色胶卷冲洗需4个工作日。","tag":"cross_lingual_positive"}
+{"id":"SG3-P2","document":"photolab.md","query":"How many business days does instant film processing take?","expected_quote":null,"tag":"similar_object_negative"}
+{"id":"SG3-P3","document":"photolab.md","query":"Can color film processing be expedited before it starts?","expected_quote":"彩色胶卷冲洗前不可加急。","tag":"negation_positive"}
+{"id":"SG3-P4","document":"photolab.md","query":"What is the processing fee for color film?","expected_quote":null,"tag":"unknown_amount_negative"}
+{"id":"SG3-C1","document":"climbing.md","query":"How often must the M7 climbing rope be inspected?","expected_quote":"M7攀岩绳每隔10周检查一次。","tag":"mixed_script_positive"}
+{"id":"SG3-C2","document":"climbing.md","query":"How often must the M9 climbing rope be inspected?","expected_quote":null,"tag":"identifier_negative"}
+{"id":"SG3-C3","document":"climbing.md","query":"May the M8 climbing rope be used when its surface is damaged?","expected_quote":null,"tag":"condition_object_negative"}

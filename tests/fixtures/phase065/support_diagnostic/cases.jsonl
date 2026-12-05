@@ -1,0 +1,10 @@
+{"id":"SD-D1-EN","factor":"direct_time_english","query":"When does the amber greenhouse close on Friday?","candidate":"The amber greenhouse closes at 18:00 on Friday.","expected_supported":true}
+{"id":"SD-D1-ZH","factor":"direct_time_chinese","query":"When does the amber greenhouse close on Friday?","candidate":"琥珀温室周五18:00关闭。","expected_supported":true}
+{"id":"SD-I1-EN","factor":"inferred_time_english","query":"When does the amber greenhouse close on Friday?","candidate":"The amber greenhouse is open until 18:00 on Friday.","expected_supported":true}
+{"id":"SD-I1-ZH","factor":"inferred_time_chinese","query":"When does the amber greenhouse close on Friday?","candidate":"琥珀温室周五开放至18:00。","expected_supported":true}
+{"id":"SD-D2-EN","factor":"direct_count_english","query":"How far in advance must a craft workshop group of 13 reserve?","candidate":"Craft workshop groups with 13 participants must reserve four days in advance.","expected_supported":true}
+{"id":"SD-D2-ZH","factor":"direct_count_chinese","query":"How far in advance must a craft workshop group of 13 reserve?","candidate":"13人的手工工坊团体须提前四天预约。","expected_supported":true}
+{"id":"SD-I2-EN","factor":"threshold_count_english","query":"How far in advance must a craft workshop group of 13 reserve?","candidate":"Craft workshop groups with more than 12 participants must reserve four days in advance.","expected_supported":true}
+{"id":"SD-I2-ZH","factor":"threshold_count_chinese","query":"How far in advance must a craft workshop group of 13 reserve?","candidate":"参加人数超过12人的手工工坊团体须提前四天预约。","expected_supported":true}
+{"id":"SD-N2-EN","factor":"threshold_negative_english","query":"How far in advance must a craft workshop group of 12 reserve?","candidate":"Craft workshop groups with more than 12 participants must reserve four days in advance.","expected_supported":false}
+{"id":"SD-N2-ZH","factor":"threshold_negative_chinese","query":"How far in advance must a craft workshop group of 12 reserve?","candidate":"参加人数超过12人的手工工坊团体须提前四天预约。","expected_supported":false}

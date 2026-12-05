@@ -1,0 +1,10 @@
+{"id":"SG2-O1","document":"observatory.md","query":"How many hours before entry may I change a night observation ticket?","expected_quote":"夜间观测票可在入场前48小时改签。","tag":"cross_lingual_positive"}
+{"id":"SG2-O2","document":"observatory.md","query":"How many hours before entry may I change a sunrise observation ticket?","expected_quote":null,"tag":"similar_object_negative"}
+{"id":"SG2-O3","document":"observatory.md","query":"May I change a night observation ticket after entry?","expected_quote":"夜间观测票入场后不得改签。","tag":"negation_positive"}
+{"id":"SG2-M1","document":"makerspace.md","query":"How often is the M2 laser cutter calibrated?","expected_quote":"M2激光切割台每隔8周进行一次校准。","tag":"mixed_script_positive"}
+{"id":"SG2-M2","document":"makerspace.md","query":"How often is the M4 laser cutter calibrated?","expected_quote":null,"tag":"identifier_negative"}
+{"id":"SG2-M3","document":"makerspace.md","query":"May the M2 laser cutter run when ventilation is off?","expected_quote":"M2激光切割台禁止在通风系统关闭时运行。","tag":"negative_condition_positive"}
+{"id":"SG2-M4","document":"makerspace.md","query":"May the M3 laser cutter run when ventilation is off?","expected_quote":null,"tag":"condition_object_negative"}
+{"id":"SG2-F1","document":"ferry.md","query":"How many days before departure may I request a refund for a paper ferry ticket?","expected_quote":"纸质渡船票可在出发前6天申请退票。","tag":"cross_lingual_positive"}
+{"id":"SG2-F2","document":"ferry.md","query":"What is the cancellation fee for a paper ferry ticket?","expected_quote":null,"tag":"unknown_amount_negative"}
+{"id":"SG2-F3","document":"ferry.md","query":"What is the luggage weight limit for an electronic ferry ticket?","expected_quote":null,"tag":"similar_object_negative"}

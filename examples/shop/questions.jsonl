@@ -1,0 +1,4 @@
+{"question":"退货：未拆封的商品可以在签收后几天内申请退货？","expected_status":"answered","expected_fact":"14 天","source":"returns.txt"}
+{"question":"配送：普通订单付款后多久发货？","expected_status":"answered","expected_fact":"2 个工作日","source":"shipping.txt"}
+{"question":"保修：台灯的保修期是多久？","expected_status":"answered","expected_fact":"12 个月","source":"warranty.txt"}
+{"question":"会员积分能换电影票吗？","expected_status":"abstained","source":null}

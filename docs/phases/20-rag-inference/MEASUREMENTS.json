@@ -1,0 +1,50 @@
+{
+  "evidence": {
+    "old": {
+      "requests": 4,
+      "correct": 4,
+      "median_seconds": 5.276,
+      "model_calls": 19,
+      "coverage_calls": 4,
+      "coverage_output_tokens": 219,
+      "total_output_tokens": 735,
+      "prefill_ms": 2000.192,
+      "decode_ms": 16221.647
+    },
+    "new": {
+      "requests": 4,
+      "correct": 4,
+      "median_seconds": 4.157,
+      "model_calls": 19,
+      "coverage_calls": 4,
+      "coverage_output_tokens": 26,
+      "total_output_tokens": 542,
+      "prefill_ms": 2156.746,
+      "decode_ms": 11959.489
+    }
+  },
+  "transfer": {
+    "old": {
+      "requests": 4,
+      "correct": 4,
+      "median_seconds": 5.788,
+      "model_calls": 20,
+      "coverage_calls": 4,
+      "coverage_output_tokens": 269,
+      "total_output_tokens": 798,
+      "prefill_ms": 2234.916,
+      "decode_ms": 17948.235
+    },
+    "new": {
+      "requests": 4,
+      "correct": 4,
+      "median_seconds": 4.656,
+      "model_calls": 20,
+      "coverage_calls": 4,
+      "coverage_output_tokens": 86,
+      "total_output_tokens": 612,
+      "prefill_ms": 2679.678,
+      "decode_ms": 14116.182
+    }
+  }
+}

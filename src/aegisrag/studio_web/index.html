@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AegisRAG Studio</title>
+  <meta name="description" content="Local workspace knowledge, grounded chat and actual execution traces">
+  <link rel="stylesheet" href="/studio/assets/style.css">
+  <script src="/studio/assets/app.js" defer></script>
+  <script src="/studio/assets/dialogue_reports.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/studio"><span class="mark">◆</span> AegisRAG <small>STUDIO</small></a>
+    <span class="environment">LOCAL WORKSPACE · ACTUAL EVENTS</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">KNOWLEDGE / CONVERSATION / EXECUTION</p>
+      <h1>Every answer has a path.</h1>
+      <p>Manage a knowledge base, ask a grounded question, and inspect the steps the backend actually ran.</p>
+    </section>
+    <section class="connection card" aria-label="Connection">
+      <div><h2>Connect to this Studio</h2><p>The operator supplies a bearer token. It stays in this page's memory until you close or disconnect.</p></div>
+      <form id="connectForm" class="connectionForm">
+        <label for="token">Bearer token</label>
+        <div class="inputrow"><input id="token" type="password" autocomplete="off" required><button type="submit">Connect</button><button id="disconnect" type="button">Disconnect</button></div>
+      </form>
+      <p id="connectionStatus" class="status" role="status">Not connected</p>
+    </section>
+    <section class="selectors card" aria-label="Active configuration">
+      <label for="kbSelect">Knowledge base<select id="kbSelect" disabled><option>Connect first</option></select></label>
+      <label for="providerSelect">Decision provider<select id="providerSelect" disabled><option>Connect first</option></select></label>
+      <span id="versionLabel" class="version">No active version</span>
+    </section>
+    <nav class="tabs" aria-label="Studio views">
+      <button type="button" data-view="knowledge" aria-pressed="true">01 <span>Knowledge Studio</span></button>
+      <button type="button" data-view="chat" aria-pressed="false">02 <span>Chat Playground</span></button>
+      <button type="button" data-view="trace" aria-pressed="false">03 <span>Trace</span></button>
+      <button type="button" data-view="benchmark" aria-pressed="false">04 <span>Benchmark Lab</span></button>
+    </nav>
+    <section id="knowledge" class="view">
+      <div class="columns">
+        <article class="card"><p class="eyebrow">SOURCE MANAGEMENT</p><h2>Upload a document</h2><p>UTF-8 Markdown or text, up to 256 KiB. The new version becomes active after the job is ready.</p>
+          <form id="uploadForm"><label for="uploadFile">Document file</label><input id="uploadFile" type="file" accept=".md,.txt,text/plain,text/markdown" required><button type="submit">Upload and publish</button></form>
+          <div id="jobStatus" role="status" class="notice">No upload in this session.</div>
+        </article>
+        <article class="card"><p class="eyebrow">ACTIVE VERSION</p><h2>Source inspection</h2><label for="documentSelect">Document<select id="documentSelect" disabled><option>No document</option></select></label><button id="inspectDocument" type="button">Inspect source and chunks</button>
+          <p id="documentMeta" class="muted">Choose an active document.</p>
+        </article>
+      </div>
+      <article class="card"><h2>Original source</h2><pre id="sourceText">No document selected.</pre><h3>Indexed chunks and offsets</h3><ol id="chunks" class="chunkList"></ol></article>
+    </section>
+    <section id="chat" class="view" hidden>
+      <div class="columns chatColumns">
+        <article class="card"><p class="eyebrow">SCOPED CONVERSATION</p><h2>Chat Playground</h2><button id="newConversation" type="button">New conversation</button><p>Questions use the selected knowledge base and provider. Order status uses only the local synthetic store configured by the operator.</p>
+          <div id="messages" class="messages" role="log" aria-live="polite"><p class="muted">Start with a question.</p></div>
+          <form id="chatForm"><label for="question">Question</label><textarea id="question" rows="3" maxlength="512" required placeholder="Ask about the selected knowledge base"></textarea><div class="inputrow"><label for="orderId">Order ID, if needed<input id="orderId" maxlength="32" placeholder="Optional"></label><button id="sendQuestion" type="submit">Send question ↗</button></div></form>
+        </article>
+        <aside class="card">
+          <section id="conversationPanel" hidden aria-live="polite"><h2>Current request</h2><div id="conversationState"></div></section>
+          <section id="coveragePanel" hidden aria-live="polite"><h2>Evidence coverage · model assessment</h2><ul id="coverageFacts"></ul></section>
+          <p class="eyebrow">SOURCE GROUNDED</p><h2>Answer evidence</h2><div id="answerSources" class="sources"><p class="muted">Actual citations appear here after an answer.</p></div></aside>
+      </div>
+    </section>
+    <section id="trace" class="view" hidden>
+      <article class="card traceHeader"><div><p class="eyebrow">OBSERVED BACKEND WORK</p><h2>Execution Trace</h2><p>Live events are stored as they occur. Reload by ID after the request or after restarting the app.</p></div><div><span id="traceMode" class="mode">NO TRACE</span><p id="traceId" class="traceId">—</p></div></article>
+      <article class="card"><form id="replayForm" class="replayForm"><label for="replayId">Trace ID</label><input id="replayId" maxlength="32" placeholder="Paste a trace ID" required><button type="submit">Reload trace</button><button id="demoTrace" type="button">Show sample</button></form><p id="traceStatus" class="muted" role="status">No trace loaded.</p></article>
+      <div class="columns traceColumns"><article class="card"><h2>Node timeline</h2><ol id="traceTimeline" class="timeline"></ol></article><aside class="card"><h2>Node detail</h2><pre id="traceDetail">Select a real observed node.</pre></aside></div>
+    </section>
+    <section id="benchmark" class="view" hidden>
+      <article class="card">
+        <h2>Whole-dialogue reports</h2>
+        <label for="dialogueFiles">Open one reviewed JSON report, or two to compare<input id="dialogueFiles" type="file" accept=".json,application/json" multiple></label>
+        <p id="dialogueStatus" role="status">Selected files are read locally in this browser.</p>
+        <div id="dialogueControls" hidden>
+          <label for="dialogueRun">Run<select id="dialogueRun"></select></label>
+          <label for="dialogueCase">Interface and conversation<select id="dialogueCase"></select></label>
+          <p id="dialogueIdentity"></p>
+          <div id="dialogueReplay"></div>
+        </div>
+        <div id="dialogueComparison"></div>
+      </article>
+      <article class="card"><p class="eyebrow">FROZEN DATASET / OBSERVED RUNS</p><h2>Benchmark Lab</h2><p>Compare registered offline runs only when dataset, snapshot, split and execution settings match. Missing usage and cost stay missing.</p><p id="benchmarkStatus" role="status" class="muted">Connect to load run history.</p></article>
+      <div class="columns">
+        <article class="card"><h2>Run history</h2><ol id="benchmarkHistory" class="history"><li class="muted">No run loaded.</li></ol></article>
+        <article class="card"><h2>Compare providers</h2><label for="benchmarkLeft">First run<select id="benchmarkLeft" disabled><option>No run</option></select></label><label for="benchmarkRight">Second run<select id="benchmarkRight" disabled><option>No run</option></select></label><button id="compareRuns" type="button">Compare compatible runs</button><p id="comparisonStatus" class="muted" role="status">Select two registered runs.</p></article>
+      </div>
+      <article class="card"><h2>Measured results</h2><div id="benchmarkChart" class="benchmarkChart"><p class="muted">Select compatible runs to see a chart.</p></div><h3>Metric table</h3><div class="tableScroll"><table id="benchmarkTable"><thead><tr><th>Metric</th><th>First run</th><th>Second run</th></tr></thead><tbody></tbody></table></div><div class="exportRow"><button type="button" data-export="json">Export JSON</button><button type="button" data-export="csv">Export CSV</button><button type="button" data-export="md">Export Markdown</button></div><p class="muted">Exports keep each run's MEASURED or DEMO DATA label. This agent-reviewed synthetic fixture does not estimate customer accuracy.</p></article>
+    </section>
+  </main>
+  <footer>Local-first inspection · Source text is never inferred from trace metadata.</footer>
+</body>
+</html>

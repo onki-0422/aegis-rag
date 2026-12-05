@@ -1,0 +1,10 @@
+{"id":"SG-W1","document":"workshop.md","query":"How many days before it starts must I reschedule the weekend pottery class?","expected_quote":"周末陶艺课须在开课前至少6天改期。","tag":"cross_lingual_positive"}
+{"id":"SG-W2","document":"workshop.md","query":"How many days before it starts must I reschedule the evening pottery class?","expected_quote":null,"tag":"similar_object_negative"}
+{"id":"SG-W3","document":"workshop.md","query":"Can I reschedule the weekend pottery class after it starts?","expected_quote":"周末陶艺课开课后不可改期。","tag":"negative_condition_positive"}
+{"id":"SG-F1","document":"fieldlab.md","query":"How often must the K4 temperature probe be calibrated?","expected_quote":"K4温度探针每隔12个月校准一次。","tag":"mixed_script_positive"}
+{"id":"SG-F2","document":"fieldlab.md","query":"How often must the K6 temperature probe be calibrated?","expected_quote":null,"tag":"identifier_negative"}
+{"id":"SG-F3","document":"fieldlab.md","query":"Can the K4 temperature probe be used below 0°C?","expected_quote":"K4温度探针不得在低于0°C的环境中使用。","tag":"negation_positive"}
+{"id":"SG-F4","document":"fieldlab.md","query":"Can the K5 temperature probe be used below 0°C?","expected_quote":null,"tag":"condition_object_negative"}
+{"id":"SG-A1","document":"archive.md","query":"For how many days may I borrow a printed map?","expected_quote":"纸质地图可借阅11天。","tag":"cross_lingual_positive"}
+{"id":"SG-A2","document":"archive.md","query":"What is the replacement fee for a printed map?","expected_quote":null,"tag":"unknown_amount_negative"}
+{"id":"SG-A3","document":"archive.md","query":"What is the download file size of a digital map?","expected_quote":null,"tag":"unknown_fact_negative"}

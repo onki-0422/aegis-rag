@@ -1,0 +1,38 @@
+{"id":"F01","question":"有哪些商品？","answer":"有澄光阅读灯 L2、云绘画笔 P8 和晨纸画纸 S4。","sources":["products.md"]}
+{"id":"F02","question":"阅读灯附带充电头吗？","answer":"不附带充电头，包装含灯体和 USB-C 线。","sources":["products.md"]}
+{"id":"F03","question":"阅读灯需要什么输入？","answer":"额定输入为 5V/2A。","sources":["products.md"]}
+{"id":"F04","question":"阅读灯有几种光？","answer":"提供暖光和白光两档。","sources":["products.md"]}
+{"id":"F05","question":"画笔能单支买吗？","answer":"不能；云绘画笔 P8 为 12 支装，不单支销售。","sources":["products.md"]}
+{"id":"F06","question":"画纸的规格是什么？","answer":"晨纸画纸 S4 每包 30 张，尺寸为 A4。","sources":["products.md"]}
+{"id":"F07","question":"支持哪些支付方式？","answer":"支持支付宝和微信支付，不支持货到付款。","sources":["purchase.md"]}
+{"id":"F08","question":"未付款订单保留多久？","answer":"保留 30 分钟，超时自动取消。","sources":["purchase.md"]}
+{"id":"F09","question":"付款后能取消吗？","answer":"进入发货处理前可申请取消；进入发货处理后须按退货政策办理。","sources":["purchase.md","returns.md"]}
+{"id":"F10","question":"多少金额免基础运费？","answer":"同一订单商品实付金额满 199 元，境内标准配送免基础运费。","sources":["purchase.md"]}
+{"id":"F11","question":"不足免运门槛基础运费多少？","answer":"基础运费为 12 元。","sources":["purchase.md"]}
+{"id":"F12","question":"优惠券抵扣前还是后判断免运？","answer":"按优惠券抵扣后的商品实付金额判断。","sources":["purchase.md"]}
+{"id":"F13","question":"现货何时交承运商？","answer":"付款成功后 2 个工作日内。","sources":["delivery.md"]}
+{"id":"F14","question":"预售何时交承运商？","answer":"商品页标记的预售结束后 5 个工作日内。","sources":["delivery.md"]}
+{"id":"F15","question":"交承运商就是签收吗？","answer":"不是；交承运商时间不是签收时间。","sources":["delivery.md"]}
+{"id":"F16","question":"工作日包括周末吗？","answer":"不包括；工作日为周一至周五且不含法定节假日。","sources":["delivery.md"]}
+{"id":"F17","question":"能查我的实时物流吗？","answer":"不能从本资料查询；发货后的物流单号在订单页面展示。","sources":["delivery.md","support.md"]}
+{"id":"F18","question":"未拆封商品多久能申请非质量退货？","answer":"配件齐全时，签收后 14 个自然日内可申请，第 14 天仍可提交。","sources":["returns.md"]}
+{"id":"F19","question":"第 15 天还能申请非质量退货吗？","answer":"不能；第 15 天起不受理此类申请。","sources":["returns.md"]}
+{"id":"F20","question":"画笔拆封后但没质量问题能退吗？","answer":"不能按非质量问题退货。","sources":["returns.md"]}
+{"id":"F21","question":"阅读灯拆封试亮能退吗？","answer":"外观完好且配件齐全时，签收后 14 个自然日内仍可申请非质量退货。","sources":["returns.md"]}
+{"id":"F22","question":"到货损坏如何报问题？","answer":"发现后 7 个自然日内在订单页面提交描述和照片，审核后告知退回方式。","sources":["returns.md"]}
+{"id":"F23","question":"退货可以直接寄吗？","answer":"不可以；须先通过订单页面取得退货受理编号，再按审核通知寄回。","sources":["returns.md"]}
+{"id":"F24","question":"非质量退货寄回运费谁承担？","answer":"由顾客承担。","sources":["returns.md"]}
+{"id":"F25","question":"质量问题寄回运费谁承担？","answer":"审核确认后由商家承担。","sources":["returns.md"]}
+{"id":"F26","question":"退货退款何时发起？","answer":"仓库收货并核验通过后，5 个工作日内按原支付渠道发起。","sources":["refunds.md"]}
+{"id":"F27","question":"未发货取消订单何时退款？","answer":"进入发货处理前成功取消时，2 个工作日内按原支付渠道发起。","sources":["purchase.md","refunds.md"]}
+{"id":"F28","question":"退货后基础运费退吗？","answer":"非质量问题不退；审核确认质量问题且随商品收取的基础运费可退。","sources":["refunds.md"]}
+{"id":"F29","question":"优惠券能退成现金吗？","answer":"不能，优惠券不折算为现金退款。","sources":["refunds.md"]}
+{"id":"F30","question":"能保证哪天退款到账吗？","answer":"不能；银行或支付平台入账时间不在本资料中承诺。","sources":["refunds.md"]}
+{"id":"F31","question":"阅读灯保修多久？","answer":"自签收之日起 12 个月。","sources":["warranty.md"]}
+{"id":"F32","question":"阅读灯哪些问题保修？","answer":"仅覆盖正常使用下的电气故障。","sources":["warranty.md"]}
+{"id":"F33","question":"阅读灯进水保修吗？","answer":"不保修；进水不在范围内。","sources":["warranty.md"]}
+{"id":"F34","question":"保修申请要提供什么？","answer":"订单编号、故障描述和清晰照片，通过订单页面提交。","sources":["warranty.md"]}
+{"id":"F35","question":"保修一定换新吗？","answer":"不一定；审核通过后维修或同型号更换，依检测结果决定。","sources":["warranty.md"]}
+{"id":"F36","question":"画笔享受阅读灯保修吗？","answer":"不适用阅读灯 L2 的 12 个月保修条款。","sources":["warranty.md"]}
+{"id":"F37","question":"退货申请从哪里发起？","answer":"从订单页面发起，提交后页面显示受理编号。","sources":["support.md"]}
+{"id":"F38","question":"有客服电话吗？","answer":"本资料没有人工客服电话。","sources":["support.md"]}

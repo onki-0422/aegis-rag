@@ -1,0 +1,3 @@
+{"id":"T00-D01","turns":[{"q":"L2 阅读灯的盒子里有没有充电头？","behavior":"answer","contains":["不含充电头"],"evidence":[["products.md","不含充电头"]]}]}
+{"id":"T00-D02","turns":[{"q":"它的保修期呢？","behavior":"clarify","contains":["请说明"],"evidence":[]}]}
+{"id":"T00-D03","turns":[{"q":"现在 P8 还剩多少盒库存？","behavior":"abstain","contains":["无法确定"],"evidence":[]}]}

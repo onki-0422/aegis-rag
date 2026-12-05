@@ -1,0 +1,4 @@
+# Synthetic order support | reference date 2026-03-18
+address-change	pending	allowed	未发运的订单可以申请更改收件地址。
+address-change	in_transit	review	运输中的订单需由人工核对地址修改申请。
+address-change	delivered	denied	已送达的订单无法修改本次配送地址。

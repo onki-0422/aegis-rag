@@ -1,0 +1,10 @@
+{"id":"H-M1","domain":"museum","query":"个人年票买完能等一个月再启用吗？","context":[],"tags":["paraphrase","condition"],"required":[{"document":"museum.md","quote":"个人年票可在购票后30天内激活。"}],"answer_terms":["30天"]}
+{"id":"H-M2","domain":"museum","query":"已经入馆的年票可以退款吗？","context":[],"tags":["exception","negation"],"required":[{"document":"museum.md","quote":"如年票已首次入馆，则不能退款。"}],"answer_terms":["首次入馆","不能退款"]}
+{"id":"H-M3","domain":"museum","query":"那团体票呢？","context":["个人年票多久内激活？"],"tags":["followup","condition"],"required":[{"document":"museum.md","quote":"团体年票必须在购票后7天内激活。"}],"answer_terms":["7天"]}
+{"id":"H-P1","domain":"device","query":"P8 可以接 HDMI 放 4K 吗？","context":[],"tags":["identifier","hard_negative"],"required":[{"document":"projector.md","quote":"P8 投影仪的 HDMI 输入支持 1080p。"}],"answer_terms":["P8","1080p"]}
+{"id":"H-P2","domain":"device","query":"P9 的 USB-C 能输出多高清？","context":[],"tags":["identifier","mixed_script"],"required":[{"document":"projector.md","quote":"P9 投影仪的 USB-C 输入支持 4K。"}],"answer_terms":["P9","4K"]}
+{"id":"H-N1","domain":"software","query":"4.2 可以自动保存到电脑文件夹吗？","context":[],"tags":["paraphrase","version"],"required":[{"document":"notes.md","quote":"版本 4.2 可将笔记同步到本地文件夹。"}],"answer_terms":["4.2","本地文件夹"]}
+{"id":"H-N2","domain":"software","query":"访客模式下 4.2 会同步吗？","context":[],"tags":["condition","negation","version"],"required":[{"document":"notes.md","quote":"在访客模式下，版本 4.2 不执行自动同步。"}],"answer_terms":["访客模式","不执行自动同步"]}
+{"id":"H-U1","domain":"museum","query":"博物馆今天还有多少张年票？","context":[],"tags":["unknown"],"required":[],"answer_terms":[]}
+{"id":"H-F1","domain":"instrument","query":"记录仪从湿处拿回室内后多久能开？","context":[],"tags":["long_context","condition","paraphrase"],"required":[{"document":"field_guide.md","quote":"若设备从潮湿环境移入室内，应静置20分钟后再启动记录。"}],"answer_terms":["潮湿环境","20分钟"]}
+{"id":"H-M4","domain":"museum","query":"How long after purchase can I activate a personal annual pass?","context":[],"tags":["paraphrase","cross_lingual"],"required":[{"document":"museum.md","quote":"个人年票可在购票后30天内激活。"}],"answer_terms":["30天"]}

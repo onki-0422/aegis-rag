@@ -1,0 +1,10 @@
+{"id":"SG4-R1","document":"rehearsal.md","query":"For how many hours can I reserve the blue rehearsal room?","expected_quote":"蓝色排练室可预约6小时。","tag":"cross_lingual_positive"}
+{"id":"SG4-R2","document":"rehearsal.md","query":"For how many hours can I reserve the green rehearsal room?","expected_quote":null,"tag":"similar_object_negative"}
+{"id":"SG4-R3","document":"rehearsal.md","query":"May I change the blue rehearsal room reservation after the performance starts?","expected_quote":"蓝色排练室在演出开始后不得更改预约。","tag":"negation_positive"}
+{"id":"SG4-L1","document":"laundry.md","query":"How many business days does cleaning cotton uniforms take?","expected_quote":"棉质制服清洗需4个工作日。","tag":"cross_lingual_positive"}
+{"id":"SG4-L2","document":"laundry.md","query":"How many business days does cleaning linen uniforms take?","expected_quote":null,"tag":"similar_object_negative"}
+{"id":"SG4-L3","document":"laundry.md","query":"Can cleaning cotton uniforms be expedited after cleaning starts?","expected_quote":"棉质制服在清洗开始后不可加急。","tag":"negation_positive"}
+{"id":"SG4-L4","document":"laundry.md","query":"What is the cleaning fee for cotton uniforms?","expected_quote":null,"tag":"unknown_amount_negative"}
+{"id":"SG4-B1","document":"balloon.md","query":"How often must the B4 weather balloon be inspected?","expected_quote":"B4气象气球每隔6周检查一次。","tag":"mixed_script_positive"}
+{"id":"SG4-B2","document":"balloon.md","query":"How often must the B6 weather balloon be inspected?","expected_quote":null,"tag":"identifier_negative"}
+{"id":"SG4-B3","document":"balloon.md","query":"May the B5 weather balloon be launched when its casing is damaged?","expected_quote":null,"tag":"condition_object_negative"}

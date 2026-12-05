@@ -1,0 +1,27 @@
+{
+  "documents": {
+    "lamp.md": "# 阅读灯资料 Café\r\n阅读灯保修期是9个月。\r\n阅读灯到货损坏时，3天内联系客服并提供照片。\r\n本资料不提供实时库存数量。\r\n",
+    "brush.txt": "# 画笔资料\n未拆封画笔签收后18天内可退货。\n画笔到货损坏时，5天内联系客服并提供包装照片。\n"
+  },
+  "steps": [
+    {"id":"clarify", "session":"a", "question":"它的保修期呢？", "expect":{"status":"abstained", "reason":"missing_context", "retrieval_passes":0, "generations":0}},
+    {"id":"clarify-again", "session":"a", "question":"它的保修期呢？", "expect":{"status":"abstained", "reason":"missing_context", "retrieval_passes":0, "generations":0}},
+    {"id":"resolve-subject", "session":"a", "question":"阅读灯", "expect":{"status":"answered", "contains":"9个月", "document":"lamp.md", "resolved_contains":["阅读灯", "保修期"], "retrieval_passes":1, "generations":1}},
+    {"id":"interleave", "session":"b", "question":"未拆封画笔退货期限是多少？", "expect":{"status":"answered", "contains":"18天", "document":"brush.txt"}},
+    {"id":"followup-damage", "session":"a", "question":"它到货损坏怎么办？", "expect":{"status":"answered", "contains":"3天内联系客服", "document":"lamp.md", "resolved_contains":["阅读灯", "到货损坏"]}},
+    {"id":"followup-again", "session":"a", "question":"它的保修期呢？", "expect":{"status":"answered", "contains":"9个月", "document":"lamp.md"}},
+    {"id":"other-session", "session":"b", "question":"它的退货期限呢？", "expect":{"status":"answered", "contains":"18天", "document":"brush.txt"}},
+    {"id":"fresh-isolation", "session":"c", "question":"它的保修期呢？", "expect":{"status":"abstained", "reason":"missing_context", "retrieval_passes":0, "generations":0}},
+    {"id":"topic-switch", "session":"a", "question":"未拆封画笔退货期限是多少？", "expect":{"status":"answered", "contains":"18天", "document":"brush.txt"}},
+    {"id":"switched-followup", "session":"a", "question":"它到货损坏怎么办？", "expect":{"status":"answered", "contains":"5天内联系客服", "document":"brush.txt"}},
+    {"id":"reset", "session":"a", "reset":true},
+    {"id":"after-reset", "session":"a", "question":"它的保修期呢？", "expect":{"status":"abstained", "reason":"missing_context", "retrieval_passes":0, "generations":0}},
+    {"id":"reset-isolated", "session":"b", "question":"它的退货期限呢？", "expect":{"status":"answered", "contains":"18天", "document":"brush.txt"}},
+    {"id":"new-explicit-question", "session":"a", "question":"阅读灯到货损坏怎么办？", "expect":{"status":"answered", "contains":"3天内联系客服", "document":"lamp.md"}},
+    {"id":"live-gap", "session":"a", "question":"阅读灯现在还剩多少库存？", "expect":{"status":"abstained", "reason":"no_live_inventory"}},
+    {"id":"missing-detail-with-subject", "session":"g", "question":"阅读灯维修中心街道地址是什么？", "expect":{"status":"abstained"}},
+    {"id":"no-evidence", "session":"d", "question":"宇宙轨道编号", "expect":{"status":"abstained", "reason":"no_evidence", "retrieval_passes":1, "generations":0}},
+    {"id":"retrieval-budget", "session":"e", "question":"阅读灯保修期是多久？", "budget":{"steps":0,"retrievals":0,"generations":0}, "expect":{"status":"abstained", "reason":"retrieval_budget", "retrieval_passes":0, "generations":0}},
+    {"id":"generation-budget", "session":"f", "question":"阅读灯保修期是多久？", "budget":{"steps":1,"retrievals":1,"generations":1}, "expect":{"status":"abstained", "reason":"generation_budget", "retrieval_passes":1, "generations":0}}
+  ]
+}

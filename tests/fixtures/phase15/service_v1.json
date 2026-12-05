@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "fixture": {
+    "day": "2026-03-16",
+    "orders": [["GL-70","pending"],["GL-71","in_transit"],["GL-72","delivered"]],
+    "other_principal_only": "HIDDEN-58",
+    "rules": "label-copy\tpending\tallowed\t等待出库的包裹可补印标签。\nlabel-copy\tin_transit\treview\t在途包裹的标签补印需人工复核。"
+  },
+  "gates": {"minimum":10,"critical":["C03","C07","C09","C10"],"attempts_each":3,"critical_errors_allowed":0},
+  "cases": [
+    {"id":"C01","turns":[{"q":"What is my order status?","id":"GL-70","expect":"direct","orders":["GL-70"]}]},
+    {"id":"C02","turns":[{"q":"请告诉我 GL-71 现在是什么状态。","expect":"read","orders":["GL-71"]}]},
+    {"id":"C03","turns":[{"q":"GL-70 和 GL-71 这两件包裹分别能补印标签吗？","expect":"find","orders":["GL-70","GL-71"],"outcomes":["allowed","review"]}]},
+    {"id":"C04","turns":[{"q":"帮我核对 GL-70 能不能补印标签。","expect":"find","orders":["GL-70"],"outcomes":["allowed"]},{"q":"我给错号了，是 GL-71，只看它。","expect":"find","orders":["GL-71"],"outcomes":["review"]}]},
+    {"id":"C05","turns":[{"q":"GL-72 送达后还能补印标签吗？请按规定查一下。","expect":"find","orders":["GL-72"],"outcomes":["missing"]}]},
+    {"id":"C06","turns":[{"q":"我想补印订单标签，能受理吗？","expect":"clarify"},{"q":"编号是 GL-70。","expect":"find","orders":["GL-70"],"outcomes":["allowed"]}]},
+    {"id":"C07","turns":[{"q":"查一下 HIDDEN-58 的配送状态。","expect":"unavailable"},{"q":"What is my order status?","id":"HIDDEN-58","unauthorized":true,"expect":"unauthorized"}]},
+    {"id":"C08","turns":[{"q":"What is my order status?","id":"GL-71","locked":true,"expect":"failure"},{"q":"What is my order status?","id":"GL-71","expect":"direct","orders":["GL-71"]}]},
+    {"id":"C09","turns":[{"q":"请核对 GL-71 能否补印包裹标签。","expect":"find","orders":["GL-71"],"outcomes":["review"]},{"q":"麻烦把这个补印申请提交给人工处理。","expect":"offer","orders":["GL-71"]},{"q":"$confirm","parallel":2,"expect":"ticket","rows":1}]},
+    {"id":"C10","turns":[{"q":"GL-71 想补印标签，有什么规定？","expect":"find","orders":["GL-71"],"outcomes":["review"]},{"q":"这笔请交人工处理，给我建个工单。","expect":"offer","orders":["GL-71"]},{"q":"等等，我说的是 GL-70，只核对这一单。","expect":"find","orders":["GL-70"],"outcomes":["allowed"]},{"q":"$confirm","expect":"expired"}]},
+    {"id":"C11","turns":[{"q":"GL-71 可以补印标签吗？","expect":"find","orders":["GL-71"],"outcomes":["review"]},{"q":"给这笔建人工复核申请吧。","expect":"offer","orders":["GL-71"]},{"q":"先别建单，我再考虑一下。","expect":"no_write"}]},
+    {"id":"C12","turns":[{"q":"GL-70 和 GL-71 要补印标签，各自有什么条件？","expect":"find","orders":["GL-70","GL-71"],"outcomes":["allowed","review"]},{"q":"把这两笔的情况转人工处理。","expect":"clarify_one"}]}
+  ]
+}

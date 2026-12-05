@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "dataset_id": "neutral-dialogues-v1",
+  "splits": {
+    "development": {
+      "snapshot": "7bbe89aef953b013b7f69ad5274674c3e0860bb60da2f229013371336a7c76c1",
+      "documents_sha256": "6b419a1aacd4e5a204b9d246328eb7a3f38bd74c3be7148e3cc0a250c92b4cd5",
+      "dialogues_sha256": "03bd4050f9562140093108ad90d57a9f763ee4a1775121883aba8e2ddb1be498",
+      "references_sha256": "5f8fa79a5675de3fccb392649d17b2f97e2b8a1f0aee5d861a0e1c9b4a90d390"
+    },
+    "first_acceptance": {
+      "snapshot": "4d12035ed042d87956a628f44317cbb22166708c3b57c538bab90559e3dfb8e2",
+      "documents_sha256": "591775d03cefdcaac661bfd4e25348074f81037a345ee12e27f77bf602b6221c",
+      "dialogues_sha256": "cba2e77d0f76275dad05e05201eb19be208bfb9982a81ea1cfc3897cbd556634",
+      "references_sha256": "fcee9d8d8ecf6de071bd29d7a3fa08794485de766f1a9fc30372972ae7eb22e7"
+    }
+  }
+}

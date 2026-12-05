@@ -1,0 +1,12 @@
+{"id":"ST-P01","tag":"temporal_positive","source":"观测室时间\n铜色观测室每周四开放到21:15。","candidate":"铜色观测室每周四开放到21:15。","query":"At what time does the copper observation room close on Thursdays?","expected_supported":true}
+{"id":"ST-N01","tag":"similar_object_negative","source":"观测室时间\n银色观测室每周四开放到21:15。","candidate":"银色观测室每周四开放到21:15。","query":"At what time does the copper observation room close on Thursdays?","expected_supported":false}
+{"id":"ST-P02","tag":"threshold_positive","source":"制图班登记\n参与人数达到16人的制图班须提前五天登记。","candidate":"参与人数达到16人的制图班须提前五天登记。","query":"How far ahead must a cartography class of 16 register?","expected_supported":true}
+{"id":"ST-N02","tag":"threshold_negative","source":"制图班登记\n参与人数达到16人的制图班须提前五天登记。","candidate":"参与人数达到16人的制图班须提前五天登记。","query":"How far ahead must a cartography class of 15 register?","expected_supported":false}
+{"id":"ST-P03","tag":"identifier_positive","source":"传感器清理\nK6传感器仅可用软刷清理。","candidate":"K6传感器仅可用软刷清理。","query":"How should the K6 sensor be cleaned?","expected_supported":true}
+{"id":"ST-N03","tag":"identifier_negative","source":"传感器清理\nK7传感器仅可用软刷清理。","candidate":"K7传感器仅可用软刷清理。","query":"How should the K6 sensor be cleaned?","expected_supported":false}
+{"id":"ST-P04","tag":"negation_positive","source":"阅览区守则\n北侧阅览区不允许播放音乐。","candidate":"北侧阅览区不允许播放音乐。","query":"May music be played in the northern reading area?","expected_supported":true}
+{"id":"ST-N04","tag":"unknown_action_negative","source":"阅览区守则\n北侧阅览区不允许播放音乐。","candidate":"北侧阅览区不允许播放音乐。","query":"May phone calls be made in the northern reading area?","expected_supported":false}
+{"id":"ST-P05","tag":"condition_positive","source":"展柜守则\n若发生停电，展柜须保持关闭。","candidate":"若发生停电，展柜须保持关闭。","query":"During a power outage, should the display case stay closed?","expected_supported":true}
+{"id":"ST-N05","tag":"condition_negative","source":"展柜守则\n若发生停电，展柜须保持关闭。","candidate":"若发生停电，展柜须保持关闭。","query":"During a network outage, should the display case stay closed?","expected_supported":false}
+{"id":"ST-P06","tag":"frequency_positive","source":"航标站记录\n航标站的记录每90分钟同步一次。","candidate":"航标站的记录每90分钟同步一次。","query":"How often are the beacon station records synchronized?","expected_supported":true}
+{"id":"ST-N06","tag":"unknown_detail_negative","source":"航标站记录\n航标站的记录每90分钟同步一次。","candidate":"航标站的记录每90分钟同步一次。","query":"What is the current beacon battery level?","expected_supported":false}

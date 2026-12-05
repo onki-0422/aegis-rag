@@ -1,0 +1,12 @@
+{"id":"SV-P01","tag":"cross_lingual_positive","source":"展馆日程\n银色展厅在周二开放至19:00。\n金色展厅在周二开放至17:00。","candidate":"银色展厅在周二开放至19:00。","query":"When does the silver gallery close on Tuesdays?","expected_supported":true}
+{"id":"SV-N01","tag":"similar_object_negative","source":"展馆日程\n银色展厅在周二开放至19:00。\n金色展厅在周二开放至17:00。","candidate":"金色展厅在周二开放至17:00。","query":"When does the silver gallery close on Tuesdays?","expected_supported":false}
+{"id":"SV-P02","tag":"identifier_positive","source":"设备清洁\nX4型显微镜的镜头可用干布擦拭。\nX5型显微镜的镜头须用软刷清洁。","candidate":"X4型显微镜的镜头可用干布擦拭。","query":"How may the X4 microscope lens be cleaned?","expected_supported":true}
+{"id":"SV-N02","tag":"identifier_negative","source":"设备清洁\nX4型显微镜的镜头可用干布擦拭。\nX5型显微镜的镜头须用软刷清洁。","candidate":"X5型显微镜的镜头须用软刷清洁。","query":"How may the X4 microscope lens be cleaned?","expected_supported":false}
+{"id":"SV-P03","tag":"condition_positive","source":"参观团登记\n预约人数超过8人的参观团须提前两天登记。","candidate":"预约人数超过8人的参观团须提前两天登记。","query":"For a tour group of nine people, how far ahead must registration happen?","expected_supported":true}
+{"id":"SV-N03","tag":"condition_negative","source":"参观团登记\n预约人数超过8人的参观团须提前两天登记。","candidate":"预约人数超过8人的参观团须提前两天登记。","query":"How far ahead must a tour group of eight people register?","expected_supported":false}
+{"id":"SV-P04","tag":"negation_positive","source":"标本室守则\n标本室不允许携带饮料。","candidate":"标本室不允许携带饮料。","query":"Are drinks prohibited in the specimen room?","expected_supported":true}
+{"id":"SV-N04","tag":"negation_condition_negative","source":"标本室守则\n标本室不允许携带饮料。","candidate":"标本室不允许携带饮料。","query":"Are backpacks prohibited in the specimen room?","expected_supported":false}
+{"id":"SV-P05","tag":"restriction_positive","source":"储物柜钥匙\n红色储物柜的钥匙仅可在周三领取。","candidate":"红色储物柜的钥匙仅可在周三领取。","query":"On which day may the red locker key be collected?","expected_supported":true}
+{"id":"SV-N05","tag":"restriction_object_negative","source":"储物柜钥匙\n红色储物柜的钥匙仅可在周三领取。","candidate":"红色储物柜的钥匙仅可在周三领取。","query":"On which day may the blue locker key be collected?","expected_supported":false}
+{"id":"SV-P06","tag":"synonym_positive","source":"河岸观测\n河岸观测点的测量记录每三小时更新一次。","candidate":"河岸观测点的测量记录每三小时更新一次。","query":"How frequently are readings refreshed at the riverside observation point?","expected_supported":true}
+{"id":"SV-N06","tag":"unknown_detail_negative","source":"河岸观测\n河岸观测点的测量记录每三小时更新一次。","candidate":"河岸观测点的测量记录每三小时更新一次。","query":"What is the current water temperature at the riverside observation point?","expected_supported":false}

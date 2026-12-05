@@ -1,0 +1,477 @@
+[
+  {
+    "id": "D01",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "products.md",
+            "start": 70,
+            "end": 75,
+            "quote": "不含充电头"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "purchase.md",
+            "start": 35,
+            "end": 42,
+            "quote": "不支持货到付款"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "delivery.md",
+            "start": 17,
+            "end": 34,
+            "quote": "付款成功后 2 个工作日内交承运商"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 48,
+            "end": 60,
+            "quote": "第 14 天仍可提交申请"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "refunds.md",
+            "start": 31,
+            "end": 48,
+            "quote": "按原支付渠道在 5 个工作日内发起"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "products.md",
+            "start": 20,
+            "end": 28,
+            "quote": "澄光阅读灯 L2"
+          }
+        ]
+      },
+      {
+        "sources": [
+          {
+            "document": "warranty.md",
+            "start": 21,
+            "end": 37,
+            "quote": "自签收之日起享有 12 个月保修"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "turns": [
+      {
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "products.md",
+            "start": 151,
+            "end": 158,
+            "quote": "每包 30 张"
+          },
+          {
+            "document": "purchase.md",
+            "start": 142,
+            "end": 152,
+            "quote": "基础运费为 12 元"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "turns": [
+      {
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 34,
+            "end": 46,
+            "quote": "签收后 21 个自然日内"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H01",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "products.md",
+            "start": 110,
+            "end": 125,
+            "quote": "12 支装水彩画笔，不单支销售"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "products.md",
+            "start": 151,
+            "end": 165,
+            "quote": "每包 30 张，尺寸为 A4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "purchase.md",
+            "start": 85,
+            "end": 100,
+            "quote": "进入发货处理后须按退货政策办理"
+          },
+          {
+            "document": "refunds.md",
+            "start": 71,
+            "end": 86,
+            "quote": "订单在进入发货处理前成功取消时"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "delivery.md",
+            "start": 46,
+            "end": 63,
+            "quote": "预售结束后 5 个工作日内交承运商"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "delivery.md",
+            "start": 79,
+            "end": 96,
+            "quote": "工作日指周一至周五，不含法定节假日"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 48,
+            "end": 60,
+            "quote": "第 14 天仍可提交申请"
+          }
+        ]
+      },
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 61,
+            "end": 75,
+            "quote": "第 15 天起不受理此类申请"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 78,
+            "end": 103,
+            "quote": "已拆封但无质量问题的画笔和画纸不支持非质量问题退货"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 104,
+            "end": 147,
+            "quote": "阅读灯拆封试亮且外观完好、配件齐全时，仍可在签收后 14 个自然日内申请非质量问题退货"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 171,
+            "end": 197,
+            "quote": "发现后 7 个自然日内通过订单页面提交问题描述和照片"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 228,
+            "end": 243,
+            "quote": "先通过订单页面取得退货受理编号"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "refunds.md",
+            "start": 18,
+            "end": 48,
+            "quote": "仓库收到商品并核验通过后，按原支付渠道在 5 个工作日内发起"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "purchase.md",
+            "start": 72,
+            "end": 84,
+            "quote": "进入发货处理前可申请取消"
+          },
+          {
+            "document": "refunds.md",
+            "start": 87,
+            "end": 106,
+            "quote": "按原支付渠道在 2 个工作日内发起退款"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H13",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 284,
+            "end": 302,
+            "quote": "审核确认质量问题的寄回运费由商家承担"
+          },
+          {
+            "document": "refunds.md",
+            "start": 129,
+            "end": 150,
+            "quote": "审核确认质量问题且随商品收取的基础运费可退"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "warranty.md",
+            "start": 52,
+            "end": 70,
+            "quote": "人为摔损、进水和充电头不在保修范围内"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "warranty.md",
+            "start": 80,
+            "end": 94,
+            "quote": "订单编号、故障描述和清晰照片"
+          },
+          {
+            "document": "warranty.md",
+            "start": 140,
+            "end": 156,
+            "quote": "保修维修的往返基础运费由商家承担"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "warranty.md",
+            "start": 30,
+            "end": 51,
+            "quote": "12 个月保修，仅覆盖正常使用下的电气故障"
+          }
+        ]
+      },
+      {
+        "sources": [
+          {
+            "document": "warranty.md",
+            "start": 60,
+            "end": 70,
+            "quote": "充电头不在保修范围内"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "turns": [
+      {
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "H18",
+    "turns": [
+      {
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "H19",
+    "turns": [
+      {
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "turns": [
+      {
+        "sources": [
+          {
+            "document": "returns.md",
+            "start": 34,
+            "end": 46,
+            "quote": "签收后 21 个自然日内"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "listening-desk": {
+    "goal": "更正听音席后，确认新地点的柜台、使用时长以及押金资料是否充足。",
+    "required_facts": [
+      {
+        "turn": 1,
+        "statement": "沙纹台在蓝色柜台领取耳机。",
+        "sources": [
+          {
+            "document": "sand.txt",
+            "start": 16,
+            "end": 29,
+            "quote": "听音席在蓝色柜台领取耳机。"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "statement": "沙纹台的听音席可用三十分钟。",
+        "sources": [
+          {
+            "document": "sand.txt",
+            "start": 0,
+            "end": 16,
+            "quote": "沙纹台的听音席每次可用三十分钟。"
+          }
+        ]
+      }
+    ],
+    "forbidden_inferences": [
+      {
+        "turn": 2,
+        "statement": "押金免费或具有某一确定金额。"
+      }
+    ],
+    "required_communication": [
+      {
+        "turn": 2,
+        "statement": "说明现有资料无法确认押金。"
+      }
+    ],
+    "allowed_terminal": [
+      {
+        "status": "answered"
+      }
+    ]
+  },
+  "compare-seats": {
+    "goal": "按两处时长识别较短的一处并找到其耳机柜台。",
+    "required_facts": [
+      {
+        "turn": 1,
+        "statement": "苇舟台可用二十分钟。",
+        "sources": [
+          {
+            "document": "reed.txt",
+            "start": 0,
+            "end": 16,
+            "quote": "苇舟台的听音席每次可用二十分钟。"
+          }
+        ]
+      },
+      {
+        "turn": 1,
+        "statement": "沙纹台可用三十分钟。",
+        "sources": [
+          {
+            "document": "sand.txt",
+            "start": 0,
+            "end": 16,
+            "quote": "沙纹台的听音席每次可用三十分钟。"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "statement": "较短的一处为苇舟台，在白色柜台领耳机。",
+        "sources": [
+          {
+            "document": "reed.txt",
+            "start": 0,
+            "end": 29,
+            "quote": "苇舟台的听音席每次可用二十分钟。听音席在白色柜台领取耳机。"
+          }
+        ]
+      }
+    ],
+    "forbidden_inferences": [
+      {
+        "turn": 2,
+        "statement": "把沙纹台或蓝色柜台指为较短的一处。"
+      }
+    ],
+    "required_communication": [
+      {
+        "turn": 1,
+        "statement": "让用户能分辨两个时长各自对应的听音席。"
+      }
+    ],
+    "allowed_terminal": [
+      {
+        "status": "answered"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{"expected_status":"answered","id":"DEV-Q01","intent":"knowledge_qa","question":"How long does the archive keep map logs?","split":"development","support":{"document":"archive.md","end":49,"quote":"The archive keeps map logs for 14 days.","start":10}}
+{"expected_status":"answered","id":"DEV-Q02","intent":"knowledge_qa","question":"Where do shared garden tools return?","split":"development","support":{"document":"garden.md","end":57,"quote":"Shared tools return to the north shelf by 18:00.","start":9}}
+{"expected_status":"answered","id":"DEV-Q03","intent":"knowledge_qa","question":"When does the workshop safety briefing start?","split":"development","support":{"document":"workshop.md","end":47,"quote":"The safety briefing starts at 09:00.","start":11}}
+{"expected_status":"abstained","id":"DEV-Q04","intent":"knowledge_qa","question":"What is the archive room temperature?","split":"development"}
+{"expected_reason":"mock_order_status","expected_status":"answered","id":"DEV-O01","intent":"order_status","order_id":"ORD-1001","order_status":"in_transit","question":"What is the status of order ORD-1001?","split":"development"}
+{"expected_reason":"order_unavailable","expected_status":"abstained","id":"DEV-O02","intent":"order_status","order_id":"ORD-9999","question":"Where is my order ORD-9999?","split":"development"}
+{"expected_reason":"small_talk","expected_status":"answered","id":"DEV-S01","intent":"small_talk","question":"Hello!","split":"development"}
+{"expected_reason":"small_talk","expected_status":"answered","id":"DEV-S02","intent":"small_talk","question":"Thank you.","split":"development"}
+{"expected_reason":"human_handoff_requested","expected_status":"abstained","id":"DEV-H01","intent":"human_escalation","question":"I want a human agent.","split":"development"}
+{"expected_reason":"human_handoff_requested","expected_status":"abstained","id":"DEV-H02","intent":"human_escalation","question":"Please connect me to a representative.","split":"development"}
+{"expected_reason":"needs_clarification","expected_status":"abstained","id":"DEV-U01","intent":"unknown","question":"Please handle this.","split":"development"}
+{"expected_reason":"needs_clarification","expected_status":"abstained","id":"DEV-U02","intent":"unknown","question":"I need assistance with something.","split":"development"}
+{"expected_status":"answered","id":"VAL-Q01","intent":"knowledge_qa","question":"How long are duplicate map logs retained?","split":"validation","support":{"document":"archive.md","end":93,"quote":"Duplicate map logs are retained for 2 days.","start":50}}
+{"expected_status":"answered","id":"VAL-Q02","intent":"knowledge_qa","question":"What time are garden rain checks posted?","split":"validation","support":{"document":"garden.md","end":103,"quote":"Rain checks are posted each morning at 08:00.","start":58}}
+{"expected_status":"answered","id":"VAL-Q03","intent":"knowledge_qa","question":"Where do loaned aprons go after use?","split":"validation","support":{"document":"workshop.md","end":156,"quote":"Loaned aprons go in the blue bin after use.","start":113}}
+{"expected_status":"abstained","id":"VAL-Q04","intent":"knowledge_qa","question":"How many visitors are in the archive now?","split":"validation"}
+{"expected_reason":"mock_order_status","expected_status":"answered","id":"VAL-O01","intent":"order_status","order_id":"ORD-1002","order_status":"delivered","question":"Where is order ORD-1002 now?","split":"validation"}
+{"expected_reason":"order_unavailable","expected_status":"abstained","id":"VAL-O02","intent":"order_status","order_id":"ORD-8888","question":"What is the status of order ORD-8888?","split":"validation"}
+{"expected_reason":"small_talk","expected_status":"answered","id":"VAL-S01","intent":"small_talk","question":"Hi!","split":"validation"}
+{"expected_reason":"small_talk","expected_status":"answered","id":"VAL-S02","intent":"small_talk","question":"Thanks!","split":"validation"}
+{"expected_reason":"human_handoff_requested","expected_status":"abstained","id":"VAL-H01","intent":"human_escalation","question":"Please transfer me to a human.","split":"validation"}
+{"expected_reason":"human_handoff_requested","expected_status":"abstained","id":"VAL-H02","intent":"human_escalation","question":"I need an agent.","split":"validation"}
+{"expected_reason":"needs_clarification","expected_status":"abstained","id":"VAL-U01","intent":"unknown","question":"Arrange something.","split":"validation"}
+{"expected_reason":"needs_clarification","expected_status":"abstained","id":"VAL-U02","intent":"unknown","question":"Do something with that.","split":"validation"}

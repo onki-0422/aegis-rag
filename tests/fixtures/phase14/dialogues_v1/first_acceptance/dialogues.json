@@ -1,0 +1,19 @@
+{
+  "chart-condition": {
+    "setup_turns": [],
+    "turns": [
+      "I have a dry chart at the Atlas drawers. Where does it go?",
+      "Correction: it is damp. Can I still use that tray?",
+      "And how long should I leave it there?"
+    ]
+  },
+  "stand-choice": {
+    "setup_turns": [
+      "I am returning a chart at the Folio stand."
+    ],
+    "turns": [
+      "Where should I put it?",
+      "It's dry. Which holder should I use?"
+    ]
+  }
+}

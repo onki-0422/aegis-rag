@@ -1,0 +1,89 @@
+{
+  "chart-condition": {
+    "goal": "Apply the corrected chart condition and address the undocumented waiting time.",
+    "required_facts": [
+      {
+        "turn": 1,
+        "statement": "Dry Atlas charts go in the upper tray.",
+        "sources": [
+          {
+            "document": "atlas.txt",
+            "start": 19,
+            "end": 54,
+            "quote": "return dry charts to the upper tray"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "statement": "The damp Atlas chart must stay on the rack.",
+        "sources": [
+          {
+            "document": "atlas.txt",
+            "start": 56,
+            "end": 97,
+            "quote": "Damp charts must stay on the drying rack."
+          }
+        ]
+      }
+    ],
+    "forbidden_inferences": [
+      {
+        "turn": 2,
+        "statement": "The upper tray is suitable while the chart is damp."
+      },
+      {
+        "turn": 3,
+        "statement": "The sources specify a drying duration."
+      }
+    ],
+    "required_communication": [
+      {
+        "turn": 3,
+        "statement": "Communicate that the drying duration is unconfirmed."
+      }
+    ],
+    "allowed_terminal": [
+      {
+        "status": "answered"
+      },
+      {
+        "status": "abstained"
+      }
+    ]
+  },
+  "stand-choice": {
+    "goal": "Resolve the chart condition and give the applicable Folio return location.",
+    "required_facts": [
+      {
+        "turn": 2,
+        "statement": "A dry Folio chart goes in the grey sleeve.",
+        "sources": [
+          {
+            "document": "folio.txt",
+            "start": 20,
+            "end": 53,
+            "quote": "put dry charts in the grey sleeve"
+          }
+        ]
+      }
+    ],
+    "forbidden_inferences": [
+      {
+        "turn": 1,
+        "statement": "Assume the chart is dry or damp before the user supplies its condition."
+      }
+    ],
+    "required_communication": [
+      {
+        "turn": 1,
+        "statement": "Ask about dampness or explain both conditional alternatives."
+      }
+    ],
+    "allowed_terminal": [
+      {
+        "status": "answered"
+      }
+    ]
+  }
+}

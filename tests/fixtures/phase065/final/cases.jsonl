@@ -1,0 +1,9 @@
+{"id":"F-A1","domain":"archive","query":"How long do I have to collect a registered manuscript?","context":[],"tags":["paraphrase","cross_lingual"],"required":[{"document":"archive.md","quote":"手稿借阅登记后可以在21天内到馆领取。"}],"answer_terms":["21天"]}
+{"id":"F-A2","domain":"archive","query":"登记邮件撤回后预约还算数吗？","context":[],"tags":["condition","exception","negation"],"required":[{"document":"archive.md","quote":"若登记邮件被撤回，领取预约立即取消。"}],"answer_terms":["撤回","取消"]}
+{"id":"F-A3","domain":"archive","query":"那撤回邮件后呢？","context":["手稿登记后多久能领取？"],"tags":["followup","condition"],"required":[{"document":"archive.md","quote":"若登记邮件被撤回，领取预约立即取消。"}],"answer_terms":["撤回","取消"]}
+{"id":"F-P1","domain":"printer","query":"R4 可以通过 Wi-Fi 发打印任务吗？","context":[],"tags":["identifier","hard_negative","negation","mixed_script"],"required":[{"document":"printer.md","quote":"R4 打印机不支持无线连接。"}],"answer_terms":["R4","不支持"]}
+{"id":"F-P2","domain":"printer","query":"R5 能打印多大的纸？","context":[],"tags":["identifier","hard_negative"],"required":[{"document":"printer.md","quote":"R5 打印机通过 Wi-Fi 接收打印任务，最高支持 A3 纸张。"}],"answer_terms":["R5","A3"]}
+{"id":"F-S1","domain":"software","query":"5.1 的行程表能保存为哪种文件？","context":[],"tags":["paraphrase","version"],"required":[{"document":"schedule.md","quote":"版本 5.1 可将日程导出为 ICS 文件。"}],"answer_terms":["ICS"]}
+{"id":"F-S2","domain":"software","query":"访客使用 5.1 时会自动同步吗？","context":[],"tags":["condition","negation","version"],"required":[{"document":"schedule.md","quote":"在访客模式下，版本 5.1 不会自动同步到本地日历。"}],"answer_terms":["访客模式","不会自动同步"]}
+{"id":"F-U1","domain":"archive","query":"资料馆今天还有多少本手稿可借？","context":[],"tags":["unknown"],"required":[],"answer_terms":[]}
+{"id":"F-I1","domain":"instrument","query":"雨天的记录仪搬进屋后要等多久再通电？","context":[],"tags":["long_context","condition","paraphrase"],"required":[{"document":"sensor.md","quote":"若记录仪在雨中使用后被带回干燥房间，须静置25分钟再接通电源。"}],"answer_terms":["雨中","25分钟"]}

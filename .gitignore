@@ -1,0 +1,14 @@
+.venv/
+.uv-cache/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.gguf
+dist/
+build/
